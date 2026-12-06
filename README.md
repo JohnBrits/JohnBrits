@@ -59,13 +59,7 @@ I'm **John Britto**, a developer interested in building web applications and wor
 | Dashboard Analytics | Python · Django | [View project](https://github.com/JohnBrits/Dashboard-Analytics-Project-using-Django) |
 | Retail Shopping Cart | React · JavaScript | [View project](https://github.com/JohnBrits/Retail-Shopping-Cart-using-React) |
 
----
 
-
-
----
-
----
 
 ## 🌐 Let's Connect
 
