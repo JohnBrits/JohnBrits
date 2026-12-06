@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
   <img
     src="https://raw.githubusercontent.com/JohnBrits/JohnBrits/main/assets/john-britto-banner.png"
     width="100%"
