@@ -1,6 +1,6 @@
  <p align="center">
   <img
-    src="https://raw.githubusercontent.com/JohnBrits/JohnBrits/main/assets/john-britto-banner.png"
+    src="https://raw.githubusercontent.com/JohnBrits/JohnBrits/main/assets/John%20Britto_%20Data%20Insights%20in%20Neon.png"
     width="100%"
     alt="John Britto - Data Analyst and MERN Stack Developer"
   />
