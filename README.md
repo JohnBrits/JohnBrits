@@ -1,10 +1,10 @@
- # 👨‍💻 JOHN BRITTO | DATA ANALYST & MERN STACK DEVELOPER
-
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:1E1B4B,70:312E81,100:2563EB&height=260&section=header&text=JOHN%20BRITTO&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=DATA%20ANALYST%20%7C%20MERN%20STACK%20DEVELOPER&descAlignY=57&descSize=19" alt="John Britto Banner"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&duration=2500&pause=800&color=60A5FA&center=true&vCenter=true&width=850&lines=Transforming+Raw+Data+into+Insights;Building+Interactive+Data+Dashboards;Exploring+Python+%7C+Power+BI+%7C+SQL;Developing+Modern+Web+Applications;MERN+Stack+%2B+Tailwind+CSS;Turning+Ideas+into+Digital+Solutions" alt="Dynamic typing animation"/>
+  <img
+    src="./assets/john-britto-banner.png"
+    width="100%"
+    alt="John Britto - Data Analyst and MERN Stack Developer"
+  />
+</div>
 
 <br/>
 
