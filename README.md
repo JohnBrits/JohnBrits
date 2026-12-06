@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="https://chatgpt.com/s/m_6b156504b3608191ac9030b9b9b01b4c"
+    src="https://raw.githubusercontent.com/JohnBrits/JohnBrits/main/assets/john-britto-banner.png"
     width="100%"
     alt="John Britto - Data Analyst and MERN Stack Developer"
   />
