@@ -61,26 +61,9 @@ I'm **John Britto**, a developer interested in building web applications and wor
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=JohnBrits&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnBrits&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=JohnBrits&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
-
-</div>
 
 ---
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/JohnBrits/JohnBrits/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
-
-</div>
 
 ---
 
