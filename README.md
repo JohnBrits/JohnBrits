@@ -1,10 +1,10 @@
- <div align="center">
+ <p align="center">
   <img
     src="https://raw.githubusercontent.com/JohnBrits/JohnBrits/main/assets/john-britto-banner.png"
     width="100%"
     alt="John Britto - Data Analyst and MERN Stack Developer"
   />
-</div>
+</p>
 
 <br/>
 
