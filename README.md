@@ -94,18 +94,10 @@ CLOUD PLATFORMS
 <div align="center">
 
 *Have an interesting idea, opportunity, or project to discuss? I'd be glad to connect.*
-
-<a href="mailto:brittojohn289@gmail.com">
-  <img src="https://img.shields.io/badge/TRANSMIT%20A%20MESSAGE-Email%20John-172554?style=for-the-badge&logo=gmail&logoColor=white" alt="Email John"/>
-</a>
-<a href="https://www.linkedin.com/in/john-britto-52872832b">
-  <img src="https://img.shields.io/badge/CONNECT%20ON-L LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
-</a>
-
+**Email:** [brittojohn289@gmail.com](mailto:brittojohn289@gmail.com)  
+**LinkedIn:** [john-britto-52872832b](https://www.linkedin.com/in/john-britto-52872832b) 
 <br/><br/>
 
-**Email:** [brittojohn289@gmail.com](mailto:brittojohn289@gmail.com)  
-**LinkedIn:** [john-britto-52872832b](https://www.linkedin.com/in/john-britto-52872832b)  
  
 
 </div>
