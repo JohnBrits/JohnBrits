@@ -63,22 +63,22 @@ Hi, I'm **John Britto**, a passionate developer and aspiring data analyst intere
 
 <div align="center">
 
-<a href="https://github.com/JohnBrits/CODECRAFT_DS_03">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBrits&repo=CODECRAFT_DS_03&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/JohnBrits/Reliance-Retail-Store-Transactions-using-Data-Bricks">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBrits&repo=Reliance-Retail-Store-Transactions-using-Data-Bricks&theme=tokyonight&hide_border=true" alt="Reliance Retail Store Transactions using Databricks"/>
 </a>
-<a href="https://github.com/JohnBrits/CODECRAFT_DS_05">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBrits&repo=CODECRAFT_DS_05&theme=tokyonight&hide_border=true"/>
+<a href="https://github.com/JohnBrits/Traffic-Accident-Analysis-using-Power-Bi">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBrits&repo=Traffic-Accident-Analysis-using-Power-Bi&theme=tokyonight&hide_border=true" alt="Traffic Accident Analysis using Power BI"/>
 </a>
 
 </div>
 
 | Project | Technologies | Repository |
 |---|---|---|
-| Customer Purchasing Behaviour | Python · Decision Tree · Data Science | [View Project](https://github.com/JohnBrits/CODECRAFT_DS_03) |
-| Traffic Accident Analysis | Power BI · Data Visualization | [View Project](https://github.com/JohnBrits/CODECRAFT_DS_05) |
-| Portfolio Website | HTML · Flask | [View Project](https://github.com/JohnBrits/Portfolio-Website-Using-Flask) |
-| Dashboard Analytics | Python · Django | [View Project](https://github.com/JohnBrits/Dashboard-Analytics-Project-using-Django) |
-| Retail Shopping Cart | React · JavaScript | [View Project](https://github.com/JohnBrits/Retail-Shopping-Cart-using-React) |
+| Reliance Retail Store Transactions | Databricks · PySpark · Delta Lake · Python · SQL | [View Project](https://github.com/JohnBrits/Reliance-Retail-Store-Transactions-using-Data-Bricks) |
+| Traffic Accident Analysis | Power BI · Data Visualization · DAX · Power Query | [View Project](https://github.com/JohnBrits/Traffic-Accident-Analysis-using-Power-Bi) |
+| Customer Purchasing Behaviour | Python · Pandas · NumPy · Scikit-learn · Decision Tree | [View Project](https://github.com/JohnBrits/Decision-Tree-for-Customer-purchasing-Behaviour) |
+| Interactive 3D Portfolio | HTML · CSS · JavaScript · Three.js | [View Project](https://github.com/JohnBrits/JohnBrits.github.io) |
+| Event Management System (UI) | React · Tailwind CSS · JavaScript | [View Project](https://github.com/JohnBrits/Event-Management-System-using-React-and-TailwindCSS) |
 
 ---
 
