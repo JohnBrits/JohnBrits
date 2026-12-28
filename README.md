@@ -1,9 +1,4 @@
-<!--
-  JOHN BRITTO | COSMIC PROFILE
-  GitHub README companion to the interactive Three.js portfolio.
-  GitHub README files do not execute custom JavaScript/WebGL, so use the live site
-  for the full interactive solar-system experience.
--->
+ 
 
 <div align="center">
 
@@ -31,13 +26,13 @@
 
 <div align="center">
 
-[ABOUT](#-planet-01--about)　·　[TOOLKIT](#-planet-02--my-toolkit)　·　[PROJECTS](#-planet-03--project-orbit)　·　[ACTIVITY](#-planet-04--github-observatory)　·　[CONTACT](#-planet-05--make-contact)
+[ABOUT](#-planet-01--about)　·　[TOOLKIT](#-planet-02--my-toolkit)　·　·　·　[CONTACT](#-planet-05--make-contact)
 
 </div>
 
 ---
 
-## 🌌 PLANET 01 / ABOUT
+## 🌌  ABOUT
 
 Hi, I'm **John Britto** — a Data Analytics graduate interested in turning information into useful insights and building thoughtful digital experiences.
 
@@ -86,17 +81,12 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 </div>
 
----
-
-
 
 <div align="center">
 
 </a>
 
 </div>
-
-
 
 <div align="center">
 
@@ -106,14 +96,9 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 </div>
 
----
+ </div>
 
-
-</div>
-
----
-
-## 📬 PLANET 05 / MAKE CONTACT
+ ## 📬 PLANET 05 / MAKE CONTACT
 
 <div align="center">
 
