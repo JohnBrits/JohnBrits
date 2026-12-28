@@ -98,17 +98,6 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 <div align="center">
 
-<a href="https://github.com/JohnBrits/Reliance-Retail-Store-Transactions-using-Data-Bricks">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBrits&repo=Reliance-Retail-Store-Transactions-using-Data-Bricks&theme=tokyonight&hide_border=true" alt="Reliance Retail Store Transactions project"/>
-</a>
-<a href="https://github.com/JohnBrits/Traffic-Accident-Analysis-using-Power-Bi">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBrits&repo=Traffic-Accident-Analysis-using-Power-Bi&theme=tokyonight&hide_border=true" alt="Traffic Accident Analysis project"/>
-</a>
-<a href="https://github.com/JohnBrits/Decision-Tree-for-Customer-purchasing-Behaviour">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBrits&repo=Decision-Tree-for-Customer-purchasing-Behaviour&theme=tokyonight&hide_border=true" alt="Customer Purchasing Behaviour project"/>
-</a>
-<a href="https://github.com/JohnBrits/JohnBrits.github.io">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JohnBrits&repo=JohnBrits.github.io&theme=tokyonight&hide_border=true" alt="Interactive 3D portfolio project"/>
 </a>
 
 </div>
