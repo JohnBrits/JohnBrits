@@ -22,7 +22,7 @@
 
 </div>
 
----
+
 
 ## ✦ NAVIGATION
 
@@ -48,7 +48,7 @@ I Like to analyze the data , understanding a problem, working with data, and cre
 
 </div>
 
----
+
 
 ##   MY TOOLKIT
 
@@ -102,7 +102,7 @@ CLOUD PLATFORMS
 
 </div>
 
----
+
 
 <div align="center">
 
