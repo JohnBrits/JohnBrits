@@ -44,14 +44,10 @@ Hi, I'm **John Britto** — a Data Analytics graduate interested in turning info
 I enjoy exploring the space between **data analytics and web development**: understanding a problem, working with data, and creating practical solutions through code.
 
 - 📊 Interested in data analytics, visualization, and business intelligence.
-- 💻 Building my skills in full-stack web development and the MERN ecosystem.
 - 🐍 Working with Python, SQL, and data-focused tools.
-- 🌐 Creating responsive web experiences with JavaScript, React, and CSS.
 - 🚀 Learning by building projects, experimenting, and improving continuously.
 
 <div align="center">
-
-**MISSION**　 Learn · Build · Analyse · Improve
 
 </div>
 
@@ -92,18 +88,13 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 ---
 
-## 🚀 PLANET 03 / PROJECT ORBIT
 
-*A selection of projects from my development and analytics journey.*
 
 <div align="center">
 
 </a>
 
 </div>
-
-| PROJECT | ORBIT / TECHNOLOGIES | EXPLORE |
- 
 
 
 | **Interactive 3D Portfolio** | Three.js · JavaScript · HTML · CSS | [Live Experience ↗](https://johnbrits.github.io/) |
