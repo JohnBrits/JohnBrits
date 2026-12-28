@@ -114,10 +114,9 @@ I enjoy exploring the space between **data analytics and web development**: unde
 </div>
 
 | PROJECT | ORBIT / TECHNOLOGIES | EXPLORE |
-|---|---|---|
+ 
 
-| **Traffic Accident Analysis** | Power BI · Data Visualization | [Repository ↗](https://github.com/JohnBrits/Traffic-Accident-Analysis-using-Power-Bi) |
-| **Customer Purchasing Behaviour** | Python · Decision Tree · Machine Learning | [Repository ↗](https://github.com/JohnBrits/Decision-Tree-for-Customer-purchasing-Behaviour) |
+
 | **Interactive 3D Portfolio** | Three.js · JavaScript · HTML · CSS | [Live Experience ↗](https://johnbrits.github.io/) |
 
 <div align="center">
@@ -130,14 +129,6 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 ---
 
-## 📡 PLANET 04 / GITHUB OBSERVATORY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JohnBrits&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=JohnBrits&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnBrits&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
 </div>
 
