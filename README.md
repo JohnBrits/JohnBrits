@@ -65,6 +65,11 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 <br/><br/>
 
+<br/><br/>
+
+**DATABASES & CLOUD PLATFORMS**
+
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,firebase,supabase,aws,azure,gcp" alt="MySQL, PostgreSQL, MongoDB, SQLite, Firebase, Supabase, AWS, Azure, Google Cloud"/>
 
 
 <div align="center">
