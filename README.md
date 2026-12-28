@@ -28,17 +28,17 @@
 
 <div align="center">
 
-[ABOUT](#-planet-01--about)　·　[TOOLKIT](#-planet-02--my-toolkit)　·　·　·　[CONTACT](#-planet-05--make-contact)
+[ABOUT](#-planet-01--about)　·　[TOOLKIT](#-planet-02--my-toolkit)　·　[CONTACT](#-planet-05--make-contact)
 
 </div>
 
----
+
 
 ## 🌌  ABOUT
 
-Hi, I'm **John Britto** — a Data Analytics graduate interested in turning information into useful insights and building thoughtful digital experiences.
+Hi, I'm **John Britto** — a Data Analytics graduate interested in turning information into useful insights.
 
-I enjoy exploring the space between **data analytics and web development**: understanding a problem, working with data, and creating practical solutions through code.
+I Like to analyze the data , understanding a problem, working with data, and creating practical solutions.
 
 - 📊 Interested in data analytics, visualization, and business intelligence.
 - 🐍 Working with Python, SQL, and data-focused tools.
@@ -50,26 +50,27 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 ---
 
-## 🪐 PLANET 02 / MY TOOLKIT
+ PLANET 02 / MY TOOLKIT
 
 <div align="center">
 
-**DATA & ANALYTICS**
+DATA & ANALYTICS
 
-<img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL"/>
-<br/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827" alt="Power BI"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Databricks-EA3E3E?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
+<img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL"/> <br/> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111827" alt="Power BI"/> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Databricks-EA3E3E?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
 
 <br/><br/>
 
+DATABASES
+
+<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite" alt="MySQL, PostgreSQL, MongoDB and SQLite"/>
+
 <br/><br/>
 
-**DATABASES & CLOUD PLATFORMS**
+CLOUD PLATFORMS
 
-<img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb,sqlite,firebase,supabase,aws,azure,gcp" alt="MySQL, PostgreSQL, MongoDB, SQLite, Firebase, Supabase, AWS, Azure, Google Cloud"/>
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp,firebase,supabase" alt="AWS, Azure, Google Cloud, Firebase and Supabase"/>
+
+</div>
 
 
 <div align="center">
