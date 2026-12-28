@@ -97,7 +97,6 @@ I enjoy exploring the space between **data analytics and web development**: unde
 </div>
 
 
-| **Interactive 3D Portfolio** | Three.js · JavaScript · HTML · CSS | [Live Experience ↗](https://johnbrits.github.io/) |
 
 <div align="center">
 
