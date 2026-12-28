@@ -65,23 +65,6 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 <br/><br/>
 
-**FRONTEND DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" alt="HTML CSS JavaScript React Tailwind CSS"/>
-
-<br/><br/>
-
-**BACKEND & FRAMEWORKS**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,django,flask" alt="Node.js Express MongoDB Django Flask"/>
-
-<br/><br/>
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git GitHub VS Code"/>
-
-</div>
 
 
 <div align="center">
