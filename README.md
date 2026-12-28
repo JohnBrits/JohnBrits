@@ -115,11 +115,10 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 | PROJECT | ORBIT / TECHNOLOGIES | EXPLORE |
 |---|---|---|
-| **Reliance Retail Store Transactions** | Databricks · Python · SQL · Data Engineering | [Repository ↗](https://github.com/JohnBrits/Reliance-Retail-Store-Transactions-using-Data-Bricks) |
+
 | **Traffic Accident Analysis** | Power BI · Data Visualization | [Repository ↗](https://github.com/JohnBrits/Traffic-Accident-Analysis-using-Power-Bi) |
 | **Customer Purchasing Behaviour** | Python · Decision Tree · Machine Learning | [Repository ↗](https://github.com/JohnBrits/Decision-Tree-for-Customer-purchasing-Behaviour) |
 | **Interactive 3D Portfolio** | Three.js · JavaScript · HTML · CSS | [Live Experience ↗](https://johnbrits.github.io/) |
-| **Event Management System UI** | React · Tailwind CSS · JavaScript | [Repository ↗](https://github.com/JohnBrits/Event-Management-System-using-React-and-TailwindCSS) |
 
 <div align="center">
 
@@ -161,7 +160,7 @@ I enjoy exploring the space between **data analytics and web development**: unde
 
 **Email:** [brittojohn289@gmail.com](mailto:brittojohn289@gmail.com)  
 **LinkedIn:** [john-britto-52872832b](https://www.linkedin.com/in/john-britto-52872832b)  
-**GitHub:** [@JohnBrits](https://github.com/JohnBrits)
+ 
 
 </div>
 
