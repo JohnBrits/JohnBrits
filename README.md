@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:02040a,45:111c3a,100:174b70&text=JOHN%20BRITTO&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=DATA%20ANALYTICS%20%20%E2%9C%A6%20%20WEB%20DEVELOPMENT&descSize=16&descAlignY=59&animation=fadeIn" width="100%" alt="John Britto — Aspiring Data Analyst with 0-1+ years of experience"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:02040a,45:111c3a,100:174b70&text=JOHN%20BRITTO&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=DATA%20ANALYTICS%20" width="100%" alt="John Britto — Aspiring Data Analyst with 0-1+ years of experience"/>
 
 <a href="https://johnbrits.github.io/">
   <img src="https://img.shields.io/badge/ENTER%20THE%20INTERACTIVE%203D%20PORTFOLIO-Explore%20the%20Universe-0b1b35?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Explore the interactive 3D portfolio"/>
